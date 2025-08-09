@@ -1,0 +1,7 @@
+Flask
+pymongo
+PyJWT
+joblib
+pandas
+numpy
+scikit-learn
